@@ -14,3 +14,24 @@
 
 ## Challenges
 * Some items on the to do list are interconnected and need different items to be completed prior to beginning work on them.
+
+# Project Snapshot 2 (3/19)
+## Completed Activities
+
+## To Do
+
+## Challenges
+
+# Project Snapshot 3 (4/2)
+## Completed Activities
+
+## To Do
+
+## Challenges
+
+# Project Snapshot 4 (4/16)
+## Completed Activities
+
+## To Do
+
+## Challenges
