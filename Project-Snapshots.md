@@ -2,6 +2,7 @@
 ## Completed Activities
 * Added player and map assets to repository
 * Added testing realm (small platform map)
+* Added Player + Player Movement
 
 ## To Do
 * Start Menu creation and transition
@@ -16,7 +17,7 @@
 * Figuring out that Unreal Engine was not going to be compatible with some of our laptops due to hardware limitations, and instead switching over to Unity Engine to compensate for that.
 
 ## Activities Behind Schedule
-* Player Implementation + Movement
+* None
 
 # Project Snapshot 2 (3/19)
 ## Completed Activities
