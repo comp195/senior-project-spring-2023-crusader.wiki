@@ -4,3 +4,13 @@
 * Added testing realm (small platform map)
 * Added player movement
 
+## To Do
+* Start Menu creation and transition
+* Pause Menu creation and transition
+* Enemies spawning on map
+* Map Creation 1 & 2
+* Player game rules
+* Player can kill enemies
+
+## Challenges
+* Some items on the to do list are interconnected and need different items to be completed prior to beginning work on them.
