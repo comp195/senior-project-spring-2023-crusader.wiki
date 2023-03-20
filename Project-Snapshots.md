@@ -22,21 +22,21 @@
 
 # Project Snapshot 2 (3/19)
 ## Completed Activities
--Enemies chase players
--Final map has been created
--Player Game rules/animations
--Start Menu and transitions
--All enemy and player animations are fully complete.
+* Enemies chase players
+* Final map has been created
+* Player Game rules/animations
+* Start Menu and transitions
+* All enemy and player animations are fully complete.
 
 ## To Do
--Pause Menu and transitions
--End Menu and transitions
--Hit Registry
--Implement boss
+* Pause Menu and transitions
+* End Menu and transitions
+* Hit Registry
+* Implement boss
 
 ## Challenges
--Hit Registry is complicated due to frames being of differing sizes
--Aaron had no power for the entire spring break, so it was hard for him to complete his assigned tasks.
+* Hit Registry is complicated due to frames being of differing sizes
+* Aaron had no power for the entire spring break, so it was hard for him to complete his assigned tasks.
 
 # Project Snapshot 3 (4/2)
 ## Completed Activities
