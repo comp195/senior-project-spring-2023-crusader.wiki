@@ -16,11 +16,12 @@
 * Some items on the to do list are interconnected and need different items to be completed prior to beginning work on them.
 * Figuring out that Unreal Engine was not going to be compatible with some of our laptops due to hardware limitations, and instead switching over to Unity Engine to compensate for that.
 
+# Project Snapshot 2 (3/19)
+
 ## Activities Behind Schedule
 * Hit Registry
 * Menus
 
-# Project Snapshot 2 (3/19)
 ## Completed Activities
 * Enemies chase players
 * Final map has been created
