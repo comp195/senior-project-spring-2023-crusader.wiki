@@ -39,11 +39,24 @@ N/A
 * Aaron had no power for the entire spring break, so it was hard for him to complete his assigned tasks.
 
 # Project Snapshot 3 (4/2)
+
 ## Completed Activities
+* Main, Pause, Options, Controls, Win, and Lose Menus implemented fully
+* Melee AI
+* Hit Registration
+* Player Health Bar
+* Spawn Enemies on Map
+* Map Adjustments
+* Door Implementation
 
 ## To Do
+* Boss AI
+* Skills
+* Fancy Text UI
 
 ## Challenges
+* We ran into a merge conflict shortly after the second snapshot, forcing us to prioritize fixing that first over our other tasks
+* Implementing Menus was rather time consuming and had to be done after the merge conflict because it directly messes with scenes in Unity.
 
 # Project Snapshot 4 (4/16)
 ## Completed Activities
