@@ -60,7 +60,15 @@ N/A
 
 # Project Snapshot 4 (4/16)
 ## Completed Activities
+* Boss AI
+* Teleportation between rooms
+* skills UI
+* Merge repository
 
 ## To Do
+* Skills implementation
+* Bug fixing
+* Official testing
 
 ## Challenges
+* A lot of last week was figuring out how to merge our branches, in the end we were able to merge them on our own. We tried getting help from Omhier and Dr. Jimenez, but they weren't really able to help.
