@@ -1,0 +1,1 @@
+We had friends play our game and provide feedback. Based on how easy they were able to play our game we made the appropriate changes. We looked for any signs of confusion when they played. We know the code works when the game ran properly in Unity. Furthermore we completed all of our milestones and fixed the major bugs that we detected. 
