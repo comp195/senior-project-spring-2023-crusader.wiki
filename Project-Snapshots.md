@@ -72,3 +72,12 @@ N/A
 
 ## Challenges
 * A lot of last week was figuring out how to merge our branches, in the end we were able to merge them on our own. We tried getting help from Omhier and Dr. Jimenez, but they weren't really able to help.
+
+# Project Snapshot 5 (5/5)
+## Completed Activities
+* Skill implementation
+* Bugfixes
+* Play testing
+
+## Challenges
+* Some of the bugs presented to us were really hard to find and edit because it would mess with other parts of the code, or make the entire project not work at all.
